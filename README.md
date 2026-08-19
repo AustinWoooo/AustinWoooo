@@ -1,10 +1,14 @@
-- 👋 Hi, I’m @AustinWoooo
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning C++, Python, JS.
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me arthur940118@gmail.com
+Hi, I’m Austin
 
-<!---
-AustinWoooo/AustinWoooo is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I’m an undergraduate student at National Taiwan University exploring problems at the intersection of physics, chemistry, astrophysics, and computation.
+
+My current interests include computational physics, astrophysics, light–matter interactions, and quantum theory, with a focus on using numerical methods to study physical systems.
+
+* Current work: Astrophysical data analysis and computational studies of light–matter interactions
+* Astrophysics: Star formation, molecular emission, radio interferometry
+* Physics: Electromagnetism, quantum optics, macroscopic QED
+* Computational interests: Numerical methods, scientific computing, electromagnetic simulations
+* Languages: Python, MATLAB, currently learning C++
+* Tools: NumPy, SciPy, CASA, CARTA, Git, Linux
+* Collaboration: Open to research and scientific computing projects
+* Contact: arthur940118@gmail.com
